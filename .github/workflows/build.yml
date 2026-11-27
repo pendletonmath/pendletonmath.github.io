@@ -1,0 +1,24 @@
+name: Build site
+on:
+  schedule:
+    - cron: "17 * * * *"      # hourly
+  workflow_dispatch:           # "Run workflow" button
+  push:
+    paths: [content.csv, sheet-url.txt, build.py]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 build.py
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Update site from sheet"
+          git pull --rebase
+          git push
