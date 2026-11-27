@@ -1,0 +1,25 @@
+page,section,date,text,link_text,url
+settings,affiliation,,"Department of Mathematics, Rutgers University",,
+settings,bio,,I am a graduate student in the Department of Mathematics at Rutgers University. My research is in number theory and combinatorics.,,
+settings,advisor,,[Advisor Name],,
+settings,advisor_url,,#,,
+settings,email,,[you@rutgers.edu],,
+settings,cv_url,,#,,
+settings,photo,,,,
+settings,arxiv_url,,"https://arxiv.org/search/math?searchtype=author&query=Pendleton,+A",,
+settings,scholar_url,,https://scholar.google.com/citations?user=5WeUqrQAAAAJ&hl=en,,
+settings,github_url,,https://github.com/pendletonmath,,
+news,,2026,New preprint with Siqi Fu on eigenvalue multiplicities and quadratic representations of integers.,Research,research.html
+news,,2026,Started a daily qualifying-exam problem site.,Daily problem,qual-daily/
+news,,20XX,[Add an update here.],,
+research,Interests,,[A sentence or two on what you work on and why.],,
+research,Publications,2025,"Improved bounds for the Index Conjecture in zero-sum theory. *Journal of Number Theory* 268 (2025), 124–141.",arXiv,https://arxiv.org/abs/2510.11976
+research,Preprints,2026,"Multiplicities of eigenvalues and quadratic representations of integers, with Siqi Fu.",arXiv,https://arxiv.org/abs/2603.14748
+research,Preprints,2025,Enumeration and distribution of permutation rows and columns in equi-*n*-squares.,arXiv,https://arxiv.org/abs/2510.11980
+research,Talks,20XX,"[Title], [Seminar / Conference]",,
+teaching,Current,,"[Course number: Title], [Term]",,
+teaching,Past,20XX,"[Course number: Title], [Institution]",,
+teaching,Resources,,Practice for the Rutgers written qualifying exams:,Daily qualifying exam problem,qual-daily/
+projects,Qualifying exam practice,,"One shared problem per day from past Rutgers math PhD written qualifying exams, with solutions where the exam PDFs include them.",Daily Qual Problem,qual-daily/
+projects,Qualifying exam practice,,A random-problem practice mode with progress tracking.,Qual-rillion,qual-daily/practice.html
+projects,Code,,,github.com/pendletonmath,https://github.com/pendletonmath
