@@ -26,7 +26,7 @@ After that, just edit the sheet. Changes show up on the site within a few minute
 Notes:
 - Anyone with the published link can read the sheet. Don't put anything private in it.
 - Visitors' browsers load the sheet from Google when they open a page.
-- Link-column cells that you type as plain years (like 2026) are fine. The published CSV keeps exactly what the cell shows.
+- Dates can be anything: `2026`, `Mar 2026`, `Spring 2026`. The site shows exactly what the cell shows.
 
 ## Option B: no Google, edit on GitHub
 Open `content.csv` in this repo on github.com, click the pencil icon, edit, and **Commit changes**. The site updates in about a minute. Leave `SHEET_CSV_URL` empty in `config.js` for this option.
